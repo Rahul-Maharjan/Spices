@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Spices | Crave It. Live It. Repeat.</title>
+    <meta
+      name="description"
+      content="Explore our spicy menu! From mild to fire - we have the perfect spice level for everyone."
+    />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>🌶️ SPICES</h2>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="menu.html" class="nav-link active">Menu</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="tel:9818639012" class="nav-link order-btn">📞 Order Now</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+      <div class="container">
+        <h1 class="page-title">
+          <span class="title-accent">Hamro</span> Special Menu!
+          <span class="fire-emoji">🔥</span>
+        </h1>
+        <p class="page-subtitle">
+          From mild to extreme fire - sabai ko lagi kehi na kehi cha!
+        </p>
+
+        <!-- Spice Level Filter -->
+        <div class="spice-filter">
+          <h3>Spice Level Filter:</h3>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-spice="all">
+              All Items
+            </button>
+            <button class="filter-btn" data-spice="1">Mild 🌶️</button>
+            <button class="filter-btn" data-spice="2">Medium 🌶️🌶️</button>
+            <button class="filter-btn" data-spice="3">Spicy 🌶️🌶️🌶️</button>
+            <button class="filter-btn" data-spice="4">Hot 🌶️🌶️🌶️🌶️</button>
+            <button class="filter-btn" data-spice="5">FIRE 🔥</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <!-- Panipuri Section -->
+        <div class="menu-category">
+          <h2 class="category-title">🥟 Panipuri Collection</h2>
+          <div class="menu-grid">
+            <div class="menu-item" data-spice="2">
+              <div class="item-image">
+                <div class="image-placeholder">🥟</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Classic Panipuri</h3>
+                <p>
+                  Traditional taste! Nostalgic flavor that takes you back to
+                  childhood!
+                </p>
+                <div class="item-details">
+                  <span class="price">Rs. 70</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Classic Panipuri', 70)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="4">
+              <div class="item-image">
+                <div class="image-placeholder">🥟</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Dhuskaune Panipuri</h3>
+                <p>Extra spicy! Memory lane ma lera jancha but mukh ma fire!</p>
+                <div class="item-details">
+                  <span class="price">Rs. 80</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Dhuskaune Panipuri', 80)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="1">
+              <div class="item-image">
+                <div class="image-placeholder">🥟</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Sweet Panipuri</h3>
+                <p>For beginners! Mild and sweet - sabai ko lagi perfect!</p>
+                <div class="item-details">
+                  <span class="price">Rs. 75</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Sweet Panipuri', 75)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="5">
+              <div class="item-image">
+                <div class="image-placeholder">🥟</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🔥🔥🔥</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Devil's Panipuri</h3>
+                <p>
+                  EXTREME WARNING! Only for the brave ones! Dare garna milcha?
+                </p>
+                <div class="item-details">
+                  <span class="price">Rs. 100</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Devils Panipuri', 100)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chatpate Section -->
+        <div class="menu-category">
+          <h2 class="category-title">🌮 Chatpate Special</h2>
+          <div class="menu-grid">
+            <div class="menu-item" data-spice="3">
+              <div class="item-image">
+                <div class="image-placeholder">🌮</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Original Chatpate</h3>
+                <p>Classic street style! Authentic taste ma modern hygiene!</p>
+                <div class="item-details">
+                  <span class="price">Rs. 85</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Original Chatpate', 85)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="5">
+              <div class="item-image">
+                <div class="image-placeholder">🌮</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🔥🔥🔥</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Fire Chatpate</h3>
+                <p>Yesto spicy ki mukh ma aago lagcha! Challenge accepted?</p>
+                <div class="item-details">
+                  <span class="price">Rs. 100</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Fire Chatpate', 100)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="2">
+              <div class="item-image">
+                <div class="image-placeholder">🌮</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Cheese Chatpate</h3>
+                <p>Modern twist! Chatpate ma cheese - unique combination!</p>
+                <div class="item-details">
+                  <span class="price">Rs. 120</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Cheese Chatpate', 120)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bhel Section -->
+        <div class="menu-category">
+          <h2 class="category-title">🥗 Bhel & More</h2>
+          <div class="menu-grid">
+            <div class="menu-item" data-spice="3">
+              <div class="item-image">
+                <div class="image-placeholder">🥗</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Street Style Bhel</h3>
+                <p>
+                  Sadak ko taste, restaurant ko hygiene! Best of both worlds!
+                </p>
+                <div class="item-details">
+                  <span class="price">Rs. 90</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Street Style Bhel', 90)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="4">
+              <div class="item-image">
+                <div class="image-placeholder">🍜</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Spicy Jhol Momo</h3>
+                <p>
+                  Momo + Spicy jhol = Perfect combo! Street food leveled up!
+                </p>
+                <div class="item-details">
+                  <span class="price">Rs. 150</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Spicy Jhol Momo', 150)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-item" data-spice="2">
+              <div class="item-image">
+                <div class="image-placeholder">🥤</div>
+                <div class="spice-meter">
+                  <span class="spice-level">🌶️🌶️</span>
+                </div>
+              </div>
+              <div class="item-content">
+                <h3>Masala Lemon Soda</h3>
+                <p>
+                  Spicy food sanga perfect pair! Cooling effect with a twist!
+                </p>
+                <div class="item-details">
+                  <span class="price">Rs. 50</span>
+                  <button
+                    class="add-btn"
+                    onclick="addToOrder('Masala Lemon Soda', 50)"
+                  >
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary (Floating) -->
+        <div class="order-summary" id="orderSummary" style="display: none">
+          <div class="summary-header">
+            <h3>Your Order 🛒</h3>
+            <button class="close-summary" onclick="closeOrderSummary()">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <div class="order-items" id="orderItems">
+            <!-- Order items will be populated by JavaScript -->
+          </div>
+          <div class="order-total">
+            <strong>Total: Rs. <span id="orderTotal">0</span></strong>
+          </div>
+          <div class="order-actions">
+            <button class="btn btn-secondary" onclick="clearOrder()">
+              Clear All
+            </button>
+            <a href="tel:9818639012" class="btn btn-primary">
+              <i class="fas fa-phone"></i> Call to Order
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="menu-cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Spice Level Choose Garyo? 🌶️</h2>
+          <p>Ab call gara ra order gara! We're waiting!</p>
+          <a href="tel:9818639012" class="btn btn-primary btn-large pulse">
+            <i class="fas fa-phone"></i> Call: 9818639012
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>🌶️ SPICES</h3>
+            <p>Crave It. Live It. Repeat.</p>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-phone"></i> 9818639012</p>
+            <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spices. Made with ❤️ in Nepal.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

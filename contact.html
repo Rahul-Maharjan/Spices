@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Spices | Get in Touch!</title>
+    <meta
+      name="description"
+      content="Contact Spices for orders, feedback, or just to say hi! Call us at 9818639012 or drop us a message."
+    />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>🌶️ SPICES</h2>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="menu.html" class="nav-link">Menu</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link active">Contact</a>
+          <a href="tel:9818639012" class="nav-link order-btn">📞 Order Now</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1 class="page-title">
+          <span class="title-accent">Contact</span> Gara Ni!
+          <span class="fire-emoji">📞</span>
+        </h1>
+        <p class="page-subtitle">
+          Order, feedback, suggestion - jei bhanne chan, hamile sunchau! Crave
+          garchhau? Call gara!
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="contact-options">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Quick Order -->
+          <div class="contact-card highlight">
+            <div class="card-icon">📞</div>
+            <h3>Quick Order</h3>
+            <p>Abhi nai order garna chahanchu? Direct call gara!</p>
+            <a href="tel:9818639012" class="btn btn-primary">
+              <i class="fas fa-phone"></i> Call: 9818639012
+            </a>
+          </div>
+
+          <!-- WhatsApp -->
+          <div class="contact-card">
+            <div class="card-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p>Message garnu cha? WhatsApp ma ping gara!</p>
+            <a
+              href="https://wa.me/9779818639012"
+              class="btn btn-secondary"
+              target="_blank"
+            >
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-card">
+            <div class="card-icon">📍</div>
+            <h3>Visit Us</h3>
+            <p>Direct aayera taste garna chahanchu?</p>
+            <div class="location-info">
+              <p><strong>Kathmandu, Nepal</strong></p>
+              <p>Exact location call garera soda!</p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-card">
+            <div class="card-icon">📧</div>
+            <h3>Email</h3>
+            <p>Formal message or feedback?</p>
+            <a href="mailto:info@spicesnepal.com" class="btn btn-secondary">
+              <i class="fas fa-envelope"></i> Send Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+      <div class="container">
+        <div class="form-content">
+          <div class="form-header">
+            <h2 class="section-title">
+              <span class="title-accent">Message</span> Pathau! 💌
+            </h2>
+            <p>
+              Feedback, suggestion, complaint - jei cha bhana! Hamile definitely
+              reply dinchhau!
+            </p>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Tumharo Naam *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Naam lekhnu..."
+                />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  placeholder="98xxxxxxxx"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email (Optional)</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Ke bare ma kura garnucha? *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select gara...</option>
+                <option value="order">Order Inquiry</option>
+                <option value="feedback">Feedback</option>
+                <option value="complaint">Complaint</option>
+                <option value="suggestion">Suggestion</option>
+                <option value="partnership">Partnership</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tumharo Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                placeholder="Ke bhanna chahanchu..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="spice-level">Favorite Spice Level?</label>
+              <div class="spice-options">
+                <label class="radio-option">
+                  <input type="radio" name="spice-level" value="mild" />
+                  <span class="radio-custom"></span>
+                  Mild 🌶️
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="spice-level" value="medium" />
+                  <span class="radio-custom"></span>
+                  Medium 🌶️🌶️
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="spice-level" value="hot" />
+                  <span class="radio-custom"></span>
+                  Hot 🌶️🌶️🌶️🌶️
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="spice-level" value="fire" />
+                  <span class="radio-custom"></span>
+                  FIRE 🔥
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-accent">Hamro</span> Location 📍
+        </h2>
+        <div class="map-container">
+          <div class="map-placeholder">
+            <div class="map-content">
+              <div class="map-icon">🗺️</div>
+              <h3>Kathmandu, Nepal</h3>
+              <p>Exact location call garera thaha pauchu!</p>
+              <a href="tel:9818639012" class="btn btn-primary">
+                <i class="fas fa-phone"></i> Call for Directions
+              </a>
+            </div>
+          </div>
+          <!-- If you have Google Maps API, replace the placeholder with actual embedded map -->
+          <!--
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..." 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+                -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-accent">Frequently</span> Asked Questions 🤔
+        </h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>Delivery time kati lagcha?</h4>
+            <p>
+              Usually 30-45 minutes! Location depend garcha. Call garera exact
+              time thaha pauchu!
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Minimum order amount cha?</h4>
+            <p>
+              Na! Ek piece pani order garna milcha. Hamile sano dekhi thulo
+              sabai order linchau!
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Payment method ke ke cha?</h4>
+            <p>
+              Cash on delivery, eSewa, Khalti, bank transfer - sabai option cha!
+              Convenient jo cha tei use gara!
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Spice level customize garna milcha?</h4>
+            <p>
+              Bilkul! Mild dekhi extreme fire samma - order gareko bela bhana,
+              hamile adjust gardinchhau!
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Return policy cha?</h4>
+            <p>
+              Quality ma problem cha bhane definitely! Call gara, hamile
+              immediately resolve garchhau!
+            </p>
+          </div>
+          <div class="faq-item">
+            <h4>Bulk order garna milcha?</h4>
+            <p>
+              Ha! Party, event ko lagi bulk order linchau. Special discount pani
+              dinchau!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="social-section">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-accent">Follow</span> Gara Ni! 📱
+        </h2>
+        <p class="social-subtitle">
+          Daily updates, memes, ra special offers ko lagi hamro social media
+          follow gara!
+        </p>
+        <div class="social-grid">
+          <a href="#" class="social-card instagram">
+            <div class="social-icon">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <h3>Instagram</h3>
+            <p>Daily food posts ra stories!</p>
+          </a>
+          <a href="#" class="social-card tiktok">
+            <div class="social-icon">
+              <i class="fab fa-tiktok"></i>
+            </div>
+            <h3>TikTok</h3>
+            <p>Funny videos ra challenges!</p>
+          </a>
+          <a href="#" class="social-card facebook">
+            <div class="social-icon">
+              <i class="fab fa-facebook"></i>
+            </div>
+            <h3>Facebook</h3>
+            <p>Community ra updates!</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section class="emergency-contact">
+      <div class="container">
+        <div class="emergency-card">
+          <div class="emergency-icon">🚨</div>
+          <h3>Emergency Order? 😱</h3>
+          <p>
+            Manche aayo, guest aayo, party cha - urgent order chahanchu? Call
+            gara abhi nai!
+          </p>
+          <a href="tel:9818639012" class="btn btn-primary btn-large pulse">
+            <i class="fas fa-phone"></i> Emergency Call: 9818639012
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>🌶️ SPICES</h3>
+            <p>Crave It. Live It. Repeat.</p>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-phone"></i> 9818639012</p>
+            <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Spices. Made with ❤️ in Nepal.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
